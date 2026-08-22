@@ -1,3 +1,11 @@
+# Pangasinan Heritage Digital Showcase
+
+**Student Name:** Jeremiah A. Macaraeg
+**Selected Framework:** React + Vite
+
+## Live Website
+https://jere-mapapgmahal.github.io/pang-heritage/
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
